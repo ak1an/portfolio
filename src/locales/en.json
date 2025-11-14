@@ -1,0 +1,37 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "home": {
+    "title": "Welcome to my Portfolio",
+    "subtitle": "Frontend Developer",
+    "description": "I create beautiful, responsive websites and applications with modern technologies."
+  },
+  "about": {
+    "title": "About Me",
+    "name": "Aktan Dev",
+    "age": "15 years old",
+    "description": "Hi! My name is Aktan, and I'm 15 years old. I was born in a small village called Bala-Aiylchy. I enjoy drawing and video editing. I love working out and studying languages. I especially love animals—they make life brighter! I'm a friendly and open person, always happy to meet new people and have new experiences. As a frontend developer, I specialize in creating responsive and user-friendly web applications using modern technologies like React, Redux, HTML, CSS, and JavaScript. I've successfully completed several projects including AnimalPedia, an animal encyclopedia built with React and Firebase, and ChineseFood, a Chinese cuisine website that integrates with external APIs. My passion for clean code and intuitive user interfaces drives me to continuously improve my skills and stay updated with the latest web development trends."
+  },
+  "projects": {
+    "title": "My Projects"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message"
+  },
+  "theme": {
+    "dark": "Dark Mode",
+    "light": "Light Mode"
+  },
+  "language": {
+    "en": "English",
+    "ru": "Русский"
+  }
+}
